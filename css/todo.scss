@@ -1,0 +1,192 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+
+background: linear-gradient(135deg, #232626 0%, #035aa8 100%);
+}
+
+.Todo_container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.Todo_list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #fff;
+    width: 30%;
+    border-radius: 5px;
+    padding: 20px;
+    gap: 10px;
+}
+.Todo_onvan{
+    padding: 15px;
+}
+.Todo_onvan > h1{
+    font-size: 1.5rem;
+    font-weight: 900;
+}
+
+.Todo_input{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 5px;
+}
+.input{
+    width: 100%;
+}
+.input > input{
+    border: 1px solid #d6d6d6;
+    outline: none;
+    font-size: 1rem;
+    width: 100%;
+    padding: 10px 3px ;
+    border-radius: 3px;
+    direction: rtl;
+}
+.input > input::placeholder{
+    padding: 5px;
+    color: #bdbcbc;
+}
+button i{
+    color: #ffff;
+    font-size: 20px;
+    font-weight: bold!important;
+}
+.inputClick > button{
+    background-color: #6aaaec;
+    border: none;
+    padding: 10px;
+    border-radius: 3px;
+}
+
+.inputClick > button:hover{
+    cursor: pointer;
+}
+
+.Todo_ul{
+    width: 100%;
+    
+}
+
+ul{
+    width: 100%;
+    list-style-type: none;
+   max-height: 300px;
+    overflow-y: auto;
+    padding-right: 3px;
+    
+}
+
+.Todo_ul > ul > li{
+    width: 100%;
+    /* padding: 10px 5px; */
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    direction: rtl;
+    margin: 5px 0px ;
+    background-color: #eef3ff;
+    
+}
+
+.text{
+    padding: 10px 10px;
+     color: #000000;
+    font-weight: 600;
+    font-size: 15px;
+}
+.text1{
+    padding: 10px 10px;
+    display: none;
+    background-color: red;
+    border-top-left-radius: 5px;
+    border-end-end-radius: 5px;
+    
+}
+
+.fa-trash{
+    background-color: red;
+    color:white;
+    font-size: 1rem;
+}
+.Todo_ul > ul > li:hover .text1{
+    display: block;
+}
+
+.text1:hover{
+   
+    cursor: pointer;
+}
+
+.Todo_footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  
+}
+
+.footer_button > button{
+    background-color: #0673d0;
+    border: none;
+    padding: 10px;
+    border-radius: 3px;
+    color: #ffff;
+    font-weight: 500;
+}
+
+.footer_button > button:hover{
+    cursor: pointer;
+}
+
+.footer_number > p{
+    color: #000000;
+    font-weight: 500;
+}
+
+
+
+
+
+/* Chrome, Edge, Safari */
+ul::-webkit-scrollbar{
+    width: 8px;
+}
+
+ul::-webkit-scrollbar-track{
+    /* background: #eef3ff; */
+    border-radius: 20px;
+    
+}
+
+ul::-webkit-scrollbar-thumb{
+    background: linear-gradient(
+        180deg,
+        #6aaaec 0%,
+        #0673d0 100%
+    );
+    border-radius: 20px;
+    border: 2px solid #eef3ff;
+}
+
+ul::-webkit-scrollbar-thumb:hover{
+    background: linear-gradient(
+        180deg,
+        #4f9cea 0%,
+        #035aa8 100%
+    );
+}
